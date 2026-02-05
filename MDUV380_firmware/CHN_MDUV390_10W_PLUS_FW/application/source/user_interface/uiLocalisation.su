@@ -1,2 +1,0 @@
-../application/source/user_interface/uiLocalisation.c:68:9:languagesGetCount	0	static
-../application/source/user_interface/uiLocalisation.c:79:6:currentLanguageGetSymbol	0	static

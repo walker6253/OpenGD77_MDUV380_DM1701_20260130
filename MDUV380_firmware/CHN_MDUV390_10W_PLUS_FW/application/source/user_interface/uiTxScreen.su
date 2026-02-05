@@ -1,4 +1,0 @@
-../application/source/user_interface/uiTxScreen.c:385:13:updateScreen	8	static
-../application/source/user_interface/uiTxScreen.c:380:6:menuTxScreenDisplaysLastHeard	0	static
-../application/source/user_interface/uiTxScreen.c:680:6:menuTxScreenHandleTxTermination	24	static
-../application/source/user_interface/uiTxScreen.c:62:14:menuTxScreen	40	static

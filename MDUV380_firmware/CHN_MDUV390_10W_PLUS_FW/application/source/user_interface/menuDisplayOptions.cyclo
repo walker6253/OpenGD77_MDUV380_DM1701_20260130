@@ -1,7 +1,0 @@
-../application/source/user_interface/menuDisplayOptions.c:1027:13:checkMinBacklightValue	4
-../application/source/user_interface/menuDisplayOptions.c:1048:13:applySettings	10
-../application/source/user_interface/menuDisplayOptions.c:1011:13:setDisplayInvert	2
-../application/source/user_interface/menuDisplayOptions.c:987:13:updateBacklightMode	4
-../application/source/user_interface/menuDisplayOptions.c:1097:13:exitCallback	10
-../application/source/user_interface/menuDisplayOptions.c:157:13:updateScreen	54
-../application/source/user_interface/menuDisplayOptions.c:112:14:menuDisplayOptions	138
