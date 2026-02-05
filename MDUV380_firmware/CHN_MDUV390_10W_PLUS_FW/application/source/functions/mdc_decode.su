@@ -1,0 +1,6 @@
+../application/source/functions/mdc_decode.c:35:13:_clearbits.constprop	4	static
+../application/source/functions/mdc_decode.c:141:13:_procbits.constprop	536	static
+../application/source/functions/mdc_decode.c:17:6:mdc_decoder_init	8	static
+../application/source/functions/mdc_decode.c:319:5:mdc_decoder_process_samples	40	static
+../application/source/functions/mdc_decode.c:365:5:mdc_decoder_get_packet	8	static
+../application/source/functions/mdc_decode.c:397:5:mdc_decoder_get_double_packet	20	static

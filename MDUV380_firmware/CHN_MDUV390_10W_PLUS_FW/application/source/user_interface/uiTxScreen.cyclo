@@ -1,0 +1,4 @@
+../application/source/user_interface/uiTxScreen.c:385:13:updateScreen	4
+../application/source/user_interface/uiTxScreen.c:380:6:menuTxScreenDisplaysLastHeard	1
+../application/source/user_interface/uiTxScreen.c:680:6:menuTxScreenHandleTxTermination	7
+../application/source/user_interface/uiTxScreen.c:62:14:menuTxScreen	125

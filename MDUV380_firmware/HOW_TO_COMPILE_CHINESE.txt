@@ -1,0 +1,23 @@
+How to Compile Chinese Firmware for OpenGD77 MDUV380/DM1701
+
+1. Open the project in STM32CubeIDE.
+2. Create a new Build Configuration:
+   - Right-click on the project name in Project Explorer.
+   - Select "Build Configurations" -> "Manage...".
+   - Click "New...".
+   - Name it "CHN_MDUV380_FW" (or similar).
+   - Copy settings from: "MDUV380_FW".
+   - Click OK.
+3. Configure the new configuration:
+   - Select the newly created configuration ("CHN_MDUV380_FW") and click "Set Active".
+   - Right-click on the project -> "Properties".
+   - Go to "C/C++ Build" -> "Settings".
+   - In the "Tool Settings" tab, go to "MCU GCC Compiler" -> "Preprocessor".
+   - In "Define symbols (-D)", click the "+" icon.
+   - Enter: LANGUAGE_BUILD_CHINESE
+   - Click OK, then Apply and Close.
+4. Build the project:
+   - Click the Hammer icon (Build).
+   - The output binary will be in the "CHN_MDUV380_FW" folder.
+5. Flash the Chinese Font:
+   - Ensure you have flashed the "ChineseFont.bin" to the external Flash at address 15.5MB (0xF80000).

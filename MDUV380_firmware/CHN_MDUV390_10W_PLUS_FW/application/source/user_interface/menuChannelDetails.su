@@ -1,0 +1,15 @@
+../application/source/user_interface/menuChannelDetails.c:851:13:updateFrequency	0	static
+../application/source/user_interface/menuChannelDetails.c:211:13:coordinateVoicePromptSpellCardinal	16	static
+../application/source/user_interface/menuChannelDetails.c:1947:13:saveChanges	112	static
+../application/source/user_interface/menuChannelDetails.c:272:13:readAprsConfig	8	static
+../application/source/user_interface/menuChannelDetails.c:194:13:updateCursor	8	static
+../application/source/user_interface/menuChannelDetails.c:234:13:coordinateSetLatOrLonCoord	24	static
+../application/source/user_interface/menuChannelDetails.c:258:13:coordinateUpdate	8	static
+../application/source/user_interface/menuChannelDetails.c:1836:13:cssIncrementFromEvent	24	static
+../application/source/user_interface/menuChannelDetails.c:2026:13:applyShiftOffset	56	static
+../application/source/user_interface/menuChannelDetails.c:1891:13:cssDecrementFromEvent	24	static
+../application/source/user_interface/menuChannelDetails.c:222:13:coordinateToString.constprop	40	static
+../application/source/user_interface/menuChannelDetails.c:293:13:updateScreen	416	static
+../application/source/user_interface/menuChannelDetails.c:2064:13:exitCallback	8	static
+../application/source/user_interface/menuChannelDetails.c:866:13:handleEvent	296	static
+../application/source/user_interface/menuChannelDetails.c:131:14:menuChannelDetails	24	static
